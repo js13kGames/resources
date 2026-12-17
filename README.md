@@ -177,6 +177,8 @@
   A hangar for building vector spaceships
 * [TinySprites](//github.com/m-de-graaff/tinysprite)
   Ultra-compact text sprite format + web editor and tiny JS runtime. Pack sprites as short strings and decode to Canvas/ImageData at runtime.
+* [SpriteSheet.dev](//spritesheet.dev)
+  Free in-browser sprite sheet maker: pack PNG frames or a GIF into one sheet, or cut a sheet back into frames. Exports TexturePacker JSON, Aseprite JSON or Sparrow XML; files are not uploaded
 
 
 ## Boilerplates
