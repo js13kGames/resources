@@ -311,6 +311,8 @@
   edit JavaScript code on phone offline
 * [Pico PubSub](https://github.com/hassanshaikley/pico-pubsub) 150 byte PubSub library.  
 * [Words](https://xem.github.io/words/) generate french and english dictionaries that suit your needs
+* [PlayShouyou SVG Badge Generator](https://play.shouyou.me/badges/)
+  Free zero-JS static SVG badge generator (under 2 KB) exporting HTML, Markdown and BBCode snippets for HTML5/WebGL indie games; no account required.
 
 
 ## Tutorials
